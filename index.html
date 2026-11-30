@@ -74,13 +74,26 @@ button{
 <div class="card">
 <h1>Beautiful Memories 📸</h1>
 <p>Some pictures of my favourite friend!</p>
-<div class="gallery">
-<div class="gallery">
-<img src="IMG-20261130-WA0029.jpg" alt="Queen👑">
-<img src="IMG-20261130-WA0035.jpg" alt="Beautiful Soul🦋">
-<img src="IMG-20261130-WA0059.jpg" alt="Special Moments❤️">
+
+<div class="gallery" style="display:flex; gap:8px; justify-content:center; align-items:flex-start;">
+
+  <div style="width:33%; text-align:center; min-width:0;">
+    <p style="font-size:10px; margin:0 0 6px; white-space:nowrap;">Queen 👑</p>
+    <img src="IMG-20261130-WA0029.jpg" alt="Queen" style="width:100%; height:150px; object-fit:cover; border-radius:12px;">
+  </div>
+
+  <div style="width:33%; text-align:center; min-width:0;">
+    <p style="font-size:10px; margin:0 0 6px; white-space:nowrap;">Beautiful Soul 🦋</p>
+    <img src="IMG-20261130-WA0035.jpg" alt="Beautiful Soul" style="width:100%; height:150px; object-fit:cover; border-radius:12px;">
+  </div>
+
+  <div style="width:33%; text-align:center; min-width:0;">
+    <p style="font-size:10px; margin:0 0 6px; white-space:nowrap;">Forever ❤️</p>
+    <img src="IMG-20261130-WA0059.jpg" alt="Forever" style="width:100%; height:150px; object-fit:cover; border-radius:12px;">
+  </div>
+
 </div>
-</div>
+
 <button onclick="show('cake')">Next 🎂</button>
 </div>
 </section>
