@@ -1,21 +1,119 @@
 
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Birthday Wishes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birthday Surprise ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ text-align:center;
+ color:#873b62;
+ background:linear-gradient(135deg,#ffe0ed,#eadfff);
+}
+section{padding:55px 15px;min-height:90vh}
+.card{
+ background:#fff9fc;
+ max-width:430px;
+ margin:20px auto;
+ padding:30px 18px;
+ border-radius:25px;
+ box-shadow:0 5px 20px #d9a4c5;
+}
+h1{color:#df5590;font-size:34px}
+h2{color:#bd5185}
+p{font-size:18px;line-height:1.6}
+button{
+ background:#e75b98;color:white;
+ border:0;border-radius:30px;
+ padding:14px 25px;font-size:17px;
+ margin:12px;cursor:pointer;
+}
+.hidden{display:none}
+.gallery{
+ display:flex;flex-wrap:wrap;
+ justify-content:center;gap:12px;
+}
+.gallery img{
+ width:43%;height:180px;
+ object-fit:cover;border-radius:15px;
+}
+.cake{font-size:90px;animation:bounce 1s infinite alternate}
+@keyframes bounce{
+ from{transform:translateY(0)}
+ to{transform:translateY(-12px)}
+}
+.heart{font-size:25px;animation:bounce 1.5s infinite}
+</style>
 </head>
-<body style="text-align:center; background-color:pink;">
+<body>
 
-    <h1 style="color:red;">🎂 Happy Birthday Bestie! 🎉</h1>
+<section>
+<div class="card">
+<div class="heart">💗 🎀 💗</div>
+<h1>Happy Birthday!</h1>
+<h2>To My Favourite one</h2>
+<p>Someone special deserves a special surprise...</p>
+<button onclick="show('gift')">Open Your Surprise 🎁</button>
+</div>
+</section>
 
-    <h2>💖 Dear Best Friend 💖</h2>
+<section id="gift" class="hidden">
+<div class="card">
+<h1>A Little Surprise! 🎀</h1>
+<p>Today is all about YOU!</p>
+<p>You are one of the most beautiful parts of my life.</p>
+<button onclick="show('photos')">Next Surprise 💗</button>
+</div>
+</section>
 
-    <p>
-        May your life be filled with happiness,<br>
-        love, success and beautiful memories! ✨
-    </p>
+<section id="photos" class="hidden">
+<div class="card">
+<h1>Beautiful Memories 📸</h1>
+<p>Some pictures of my favourite friend!</p>
+<div class="gallery">
+<img src="photo1.jpg" alt="Birthday girl">
+<img src="photo2.jpg" alt="Birthday girl">
+<img src="photo3.jpg" alt="Birthday girl">
+</div>
+<button onclick="show('cake')">Next 🎂</button>
+</div>
+</section>
 
-    <h2>🎁 Stay Happy Forever! 🥰</h2>
+<section id="cake" class="hidden">
+<div class="card">
+<h1>Make a Wish! ✨</h1>
+<div class="cake">🎂</div>
+<p>May all your dreams come true!</p>
+<button onclick="show('final')">One Last Surprise 💌</button>
+</div>
+</section>
 
+<section id="final" class="hidden">
+<div class="card">
+<h1>For You ❤️</h1>
+<p>
+Thank you for being such a special person
+in my life. May your days always be filled
+with happiness, laughter and endless love.
+</p>
+<h2>Happy Birthday, Bestie! 🦋</h2>
+<div class="heart">❤️ ♾️ ❤️</div>
+<p>Forever my favourite girl!</p>
+</div>
+</section>
+
+<script>
+function show(id){
+ document.querySelectorAll("section").forEach(
+ s=>s.classList.add("hidden")
+ );
+ document.getElementById(id).classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+</script>
 </body>
 </html>
